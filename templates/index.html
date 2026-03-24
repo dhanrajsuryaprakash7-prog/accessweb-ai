@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AccessWeb AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="main">
+
+  <div class="header">
+    <h1>AccessWeb AI</h1>
+    <p>Making the Web Readable for Everyone</p>
+  </div>
+
+  <div class="controls">
+    <button onclick="increaseFont()">A+</button>
+    <button onclick="decreaseFont()">A-</button>
+    <button onclick="toggleTheme()">🌙</button>
+  </div>
+
+  <div class="card input-card">
+    <input type="text" id="url" placeholder="Paste website URL here...">
+    <button class="fetch-btn" onclick="fetchWebsite()">Fetch</button>
+  </div>
+
+  <div class="content-grid">
+
+    <!-- ORIGINAL -->
+    <div class="card">
+      <h3>Original Content</h3>
+      <textarea id="inputText"></textarea>
+      <button class="secondary" onclick="readOriginal()">🔊 Read Original</button>
+    </div>
+
+    <!-- SIMPLIFIED -->
+    <div class="card">
+      <h3>Simplified Content</h3>
+      <div id="output">Result will appear here...</div>
+      <button class="primary" onclick="simplifyText()">✨ Simplify</button>
+      <button class="secondary" onclick="readSimplified()">🔊 Read Simplified</button>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
